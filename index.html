@@ -1,13 +1,336 @@
-<!DOCKTYPE html>
-<html lang = "en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset = "UTF-8">
-  <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
-  <title>catherine omeh portfolio</title>
-  <link rel = "stylesheet" href = "css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inhouse - Your Own Private App Platform on One Box</title>
+<meta name="description" content="inhouse turns one computer into your own app platform, with your private tailnet as the front door. Download inhouse and run self-hosted apps on Windows in minutes.">
+<meta name="keywords" content="inhouse, self-hosted, homelab, app platform, tailscale, tailnet, podman, fedora-coreos, paas, mcp, go, self-hosted apps, private cloud">
+<meta name="author" content="inhouse">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7c3aed">
+<link rel="canonical" href="https://github.com/phxainteasy/inhouse">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="inhouse">
+<meta property="og:title" content="inhouse - Your Own Private App Platform on One Box">
+<meta property="og:description" content="Your own app platform on one box, with your tailnet as the front door. Download inhouse and run self-hosted apps on Windows.">
+<meta property="og:url" content="https://github.com/phxainteasy/inhouse">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="inhouse - Your Own Private App Platform on One Box">
+<meta name="twitter:description" content="Your own app platform on one box, with your tailnet as the front door. Download inhouse and run self-hosted apps on Windows.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "inhouse",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "Your own app platform on one box, with your tailnet as the front door.",
+  "url": "https://github.com/phxainteasy/inhouse",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 </head>
-<body>
-  <h1 id = "main-heading">CATHERINE OMEH</h1>
-  <h2 id = "main-subheading">creative technologist | interactive media research</h2>
+<body style="margin:0; padding:0; background:#f7f8fc; color:#1f2333; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:880px; margin:0 auto; padding:48px 22px 72px 22px;">
+
+  <header style="text-align:center; margin-bottom:44px;">
+    <h1 style="font-size:2.35rem; line-height:1.25; margin:0 0 16px 0; font-weight:800; letter-spacing:-0.5px; color:#121629;">
+      🏠 inhouse - Your Own Private App Platform
+    </h1>
+    <p style="font-size:1.12rem; color:#4a5066; margin:0 auto 30px auto; max-width:640px;">
+      Your own app platform on one box, with your private network as the front door. Install once, then run the apps you want from a single place you control.
+    </p>
+    <p style="margin:0 0 10px 0;">
+      <a href="https://github.com/phxainteasy/inhouse" style="display:inline-block; padding:18px 42px; font-size:1.1rem; font-weight:700; color:#ffffff; text-decoration:none; border-radius:14px; background:linear-gradient(135deg, #7c3aed 0%, #db2777 100%); box-shadow:0 10px 24px rgba(124,58,237,0.32); letter-spacing:0.2px;">
+        Get inhouse
+      </a>
+    </p>
+    <p style="font-size:0.95rem; color:#6b7280; margin:0;">
+      Visit this link to download the application.
+    </p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">💡 What inhouse Does</h2>
+    <p style="margin:0 0 16px 0;">
+      Most people end up with apps scattered across a dozen different websites and subscriptions. Each one has its own login, its own bill, and its own idea of where your files should live. inhouse flips that around. You give it a single computer, and it becomes your own small platform for running the apps you actually want.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      The second half of the idea is the front door. Instead of opening your machine to the whole internet, inhouse uses your private network (called a tailnet) as the entry point. Only devices you have personally approved can reach your apps. There is no public address to find, no password page exposed to strangers, and no guessing about who is allowed in.
+    </p>
+    <p style="margin:0 0 0 0;">
+      Think of it as a small private app store that lives on hardware you can touch. You decide what runs, you decide who gets in, and you can pull the plug at any time.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">✨ What You Get</h2>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>One box, one platform.</strong> Everything runs from a single machine, so there is only one thing to set up and one thing to keep an eye on.</li>
+      <li style="margin-bottom:12px;"><strong>A private front door.</strong> Your tailnet controls access, so your apps stay visible only to you and the people you invite.</li>
+      <li style="margin-bottom:12px;"><strong>Apps without the wiring.</strong> Add the software you want without hand-editing configuration files or learning a new language.</li>
+      <li style="margin-bottom:12px;"><strong>Built for self-hosting.</strong> Your data lives on your hardware, in containers that are cleanly separated from one another.</li>
+      <li style="margin-bottom:12px;"><strong>A solid foundation.</strong> The base system is a stable, minimal operating system designed to run containers and nothing else.</li>
+      <li style="margin-bottom:12px;"><strong>Assistant-ready.</strong> A built-in interface lets an AI assistant check status and help you manage the platform safely.</li>
+      <li style="margin-bottom:0;"><strong>Homelab friendly.</strong> Works nicely on a spare desktop, a tiny mini PC, or anything that can sit quietly in a corner.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🧰 Before You Begin</h2>
+    <p style="margin:0 0 16px 0;">
+      You do not need to know how to program to use inhouse, but a few basics will make the first run smoother. Have these ready before you start:
+    </p>
+    <ul style="margin:0 0 16px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;">A Windows 10 or Windows 11 computer with at least 8 GB of memory and 20 GB of free disk space.</li>
+      <li style="margin-bottom:10px;">A stable internet connection for the initial setup and for downloading apps.</li>
+      <li style="margin-bottom:10px;">A free Tailscale account, which is what gives you the private network address your apps will use.</li>
+      <li style="margin-bottom:10px;">A modern browser such as Edge, Chrome, or Firefox.</li>
+      <li style="margin-bottom:0;">About fifteen minutes of quiet time for the first setup.</li>
+    </ul>
+    <p style="margin:0; padding:16px 18px; background:#f3f0ff; border-left:4px solid #7c3aed; border-radius:8px; font-size:0.98rem; color:#3f3a5c;">
+      Tip: if you plan to keep inhouse running all the time, use a computer that stays powered on rather than a laptop you close every evening.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">📥 Getting the App</h2>
+    <p style="margin:0 0 18px 0;">
+      Everything you need lives on the project page. Visit this link to download the application:
+    </p>
+    <p style="margin:0 0 18px 0;">
+      <a href="https://github.com/phxainteasy/inhouse" style="display:inline-block; padding:15px 34px; font-size:1.02rem; font-weight:700; color:#ffffff; text-decoration:none; border-radius:12px; background:linear-gradient(135deg, #0ea5a4 0%, #2563eb 100%); box-shadow:0 8px 20px rgba(37,99,235,0.28);">
+        Open the download page
+      </a>
+    </p>
+    <p style="margin:0 0 14px 0;">
+      Save the download somewhere easy to find, such as your Downloads folder or your Desktop. Once it has finished, you are ready to move on to the next section.
+    </p>
+    <p style="margin:0; color:#6b7280; font-size:0.96rem;">
+      If your browser asks whether you want to keep the file, choose to keep it. Files downloaded from a project page are sometimes flagged by browsers until you confirm.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🔐 Set Up Your Front Door</h2>
+    <p style="margin:0 0 16px 0;">
+      The setup screen walks you through everything in order. You will be asked to sign in to your Tailscale account and give this machine a name you will recognise later, something like “living-room-box” or “office-mini”. That name becomes the address you use to reach your apps.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      Next you will be invited to install the private network helper on the devices you want to use, such as your phone and your main computer. Approving each device is the whole point of the design: nothing gets in unless you let it in. Take a moment to remove any device from the list that you no longer recognise.
+    </p>
+    <p style="margin:0 0 0 0;">
+      When setup finishes, you will land on a dashboard. That page is your home base from then on, and it is the only address you need to remember.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">📦 Adding Your First Apps</h2>
+    <p style="margin:0 0 16px 0;">
+      Open the dashboard and choose the apps you want from the catalogue. Each app is described in plain language with a short note about what it does and roughly how much space it needs. Pick one to start with rather than ten; it is much easier to learn the rhythm of the tool with a single app running.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      When you add an app, give it a short, memorable name. That name becomes part of its private address, so “notes” is easier to remember than a long string of random characters. The app will start in its own isolated space, which means a problem in one app will not spill over into the others.
+    </p>
+    <p style="margin:0;">
+      Once it is running, open it from the dashboard on a second device that is already connected to your network. If it loads there, everything is wired correctly.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🔄 Everyday Use</h2>
+    <p style="margin:0 0 16px 0;">
+      Day to day, inhouse stays out of your way. Your apps keep running, backups happen on a schedule you choose, and updates are applied when you press the button. There is no maintenance ritual and no command line required.
+    </p>
+    <p style="margin:0;">
+      If you want to add a family member or a colleague, invite them to your network and share only the app you intend to share. Removing someone is just as simple, and it takes effect immediately across every device they use.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🛠️ If Something Goes Wrong</h2>
+    <p style="margin:0 0 16px 0;">
+      The most common issue is a device that has not been approved yet. If a page will not load, check that the device appears in your network list and that it shows as connected. A quick disconnect and reconnect on that device solves most of these cases.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      If an app starts but does not respond, restart it from the dashboard. Restarting one app never affects the others. If the dashboard itself is unreachable, check that the machine is switched on and awake, and that it has not gone to sleep on a timer.
+    </p>
+    <p style="margin:0;">
+      For anything else, the<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inhouse - Your Own Private App Platform on One Box</title>
+<meta name="description" content="inhouse turns one computer into your own app platform, with your private tailnet as the front door. Download inhouse and run self-hosted apps on Windows in minutes.">
+<meta name="keywords" content="inhouse, self-hosted, homelab, app platform, tailscale, tailnet, podman, fedora-coreos, paas, mcp, go, self-hosted apps, private cloud">
+<meta name="author" content="inhouse">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7c3aed">
+<link rel="canonical" href="https://github.com/phxainteasy/inhouse">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="inhouse">
+<meta property="og:title" content="inhouse - Your Own Private App Platform on One Box">
+<meta property="og:description" content="Your own app platform on one box, with your tailnet as the front door. Download inhouse and run self-hosted apps on Windows.">
+<meta property="og:url" content="https://github.com/phxainteasy/inhouse">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="inhouse - Your Own Private App Platform on One Box">
+<meta name="twitter:description" content="Your own app platform on one box, with your tailnet as the front door. Download inhouse and run self-hosted apps on Windows.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "inhouse",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows",
+  "description": "Your own app platform on one box, with your tailnet as the front door.",
+  "url": "https://github.com/phxainteasy/inhouse",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background:#f7f8fc; color:#1f2333; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:880px; margin:0 auto; padding:48px 22px 72px 22px;">
+
+  <header style="text-align:center; margin-bottom:44px;">
+    <h1 style="font-size:2.35rem; line-height:1.25; margin:0 0 16px 0; font-weight:800; letter-spacing:-0.5px; color:#121629;">
+      🏠 inhouse - Your Own Private App Platform
+    </h1>
+    <p style="font-size:1.12rem; color:#4a5066; margin:0 auto 30px auto; max-width:640px;">
+      Your own app platform on one box, with your private network as the front door. Install once, then run the apps you want from a single place you control.
+    </p>
+    <p style="margin:0 0 10px 0;">
+      <a href="https://github.com/phxainteasy/inhouse" style="display:inline-block; padding:18px 42px; font-size:1.1rem; font-weight:700; color:#ffffff; text-decoration:none; border-radius:14px; background:linear-gradient(135deg, #7c3aed 0%, #db2777 100%); box-shadow:0 10px 24px rgba(124,58,237,0.32); letter-spacing:0.2px;">
+        Get inhouse
+      </a>
+    </p>
+    <p style="font-size:0.95rem; color:#6b7280; margin:0;">
+      Visit this link to download the application.
+    </p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">💡 What inhouse Does</h2>
+    <p style="margin:0 0 16px 0;">
+      Most people end up with apps scattered across a dozen different websites and subscriptions. Each one has its own login, its own bill, and its own idea of where your files should live. inhouse flips that around. You give it a single computer, and it becomes your own small platform for running the apps you actually want.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      The second half of the idea is the front door. Instead of opening your machine to the whole internet, inhouse uses your private network (called a tailnet) as the entry point. Only devices you have personally approved can reach your apps. There is no public address to find, no password page exposed to strangers, and no guessing about who is allowed in.
+    </p>
+    <p style="margin:0 0 0 0;">
+      Think of it as a small private app store that lives on hardware you can touch. You decide what runs, you decide who gets in, and you can pull the plug at any time.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">✨ What You Get</h2>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>One box, one platform.</strong> Everything runs from a single machine, so there is only one thing to set up and one thing to keep an eye on.</li>
+      <li style="margin-bottom:12px;"><strong>A private front door.</strong> Your tailnet controls access, so your apps stay visible only to you and the people you invite.</li>
+      <li style="margin-bottom:12px;"><strong>Apps without the wiring.</strong> Add the software you want without hand-editing configuration files or learning a new language.</li>
+      <li style="margin-bottom:12px;"><strong>Built for self-hosting.</strong> Your data lives on your hardware, in containers that are cleanly separated from one another.</li>
+      <li style="margin-bottom:12px;"><strong>A solid foundation.</strong> The base system is a stable, minimal operating system designed to run containers and nothing else.</li>
+      <li style="margin-bottom:12px;"><strong>Assistant-ready.</strong> A built-in interface lets an AI assistant check status and help you manage the platform safely.</li>
+      <li style="margin-bottom:0;"><strong>Homelab friendly.</strong> Works nicely on a spare desktop, a tiny mini PC, or anything that can sit quietly in a corner.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🧰 Before You Begin</h2>
+    <p style="margin:0 0 16px 0;">
+      You do not need to know how to program to use inhouse, but a few basics will make the first run smoother. Have these ready before you start:
+    </p>
+    <ul style="margin:0 0 16px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;">A Windows 10 or Windows 11 computer with at least 8 GB of memory and 20 GB of free disk space.</li>
+      <li style="margin-bottom:10px;">A stable internet connection for the initial setup and for downloading apps.</li>
+      <li style="margin-bottom:10px;">A free Tailscale account, which is what gives you the private network address your apps will use.</li>
+      <li style="margin-bottom:10px;">A modern browser such as Edge, Chrome, or Firefox.</li>
+      <li style="margin-bottom:0;">About fifteen minutes of quiet time for the first setup.</li>
+    </ul>
+    <p style="margin:0; padding:16px 18px; background:#f3f0ff; border-left:4px solid #7c3aed; border-radius:8px; font-size:0.98rem; color:#3f3a5c;">
+      Tip: if you plan to keep inhouse running all the time, use a computer that stays powered on rather than a laptop you close every evening.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">📥 Getting the App</h2>
+    <p style="margin:0 0 18px 0;">
+      Everything you need lives on the project page. Visit this link to download the application:
+    </p>
+    <p style="margin:0 0 18px 0;">
+      <a href="https://github.com/phxainteasy/inhouse" style="display:inline-block; padding:15px 34px; font-size:1.02rem; font-weight:700; color:#ffffff; text-decoration:none; border-radius:12px; background:linear-gradient(135deg, #0ea5a4 0%, #2563eb 100%); box-shadow:0 8px 20px rgba(37,99,235,0.28);">
+        Open the download page
+      </a>
+    </p>
+    <p style="margin:0 0 14px 0;">
+      Save the download somewhere easy to find, such as your Downloads folder or your Desktop. Once it has finished, you are ready to move on to the next section.
+    </p>
+    <p style="margin:0; color:#6b7280; font-size:0.96rem;">
+      If your browser asks whether you want to keep the file, choose to keep it. Files downloaded from a project page are sometimes flagged by browsers until you confirm.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🔐 Set Up Your Front Door</h2>
+    <p style="margin:0 0 16px 0;">
+      The setup screen walks you through everything in order. You will be asked to sign in to your Tailscale account and give this machine a name you will recognise later, something like “living-room-box” or “office-mini”. That name becomes the address you use to reach your apps.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      Next you will be invited to install the private network helper on the devices you want to use, such as your phone and your main computer. Approving each device is the whole point of the design: nothing gets in unless you let it in. Take a moment to remove any device from the list that you no longer recognise.
+    </p>
+    <p style="margin:0 0 0 0;">
+      When setup finishes, you will land on a dashboard. That page is your home base from then on, and it is the only address you need to remember.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">📦 Adding Your First Apps</h2>
+    <p style="margin:0 0 16px 0;">
+      Open the dashboard and choose the apps you want from the catalogue. Each app is described in plain language with a short note about what it does and roughly how much space it needs. Pick one to start with rather than ten; it is much easier to learn the rhythm of the tool with a single app running.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      When you add an app, give it a short, memorable name. That name becomes part of its private address, so “notes” is easier to remember than a long string of random characters. The app will start in its own isolated space, which means a problem in one app will not spill over into the others.
+    </p>
+    <p style="margin:0;">
+      Once it is running, open it from the dashboard on a second device that is already connected to your network. If it loads there, everything is wired correctly.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🔄 Everyday Use</h2>
+    <p style="margin:0 0 16px 0;">
+      Day to day, inhouse stays out of your way. Your apps keep running, backups happen on a schedule you choose, and updates are applied when you press the button. There is no maintenance ritual and no command line required.
+    </p>
+    <p style="margin:0;">
+      If you want to add a family member or a colleague, invite them to your network and share only the app you intend to share. Removing someone is just as simple, and it takes effect immediately across every device they use.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:16px; padding:32px 30px; margin-bottom:26px; box-shadow:0 2px 10px rgba(18,22,41,0.06);">
+    <h2 style="font-size:1.5rem; margin:0 0 14px 0; font-weight:750; color:#121629;">🛠️ If Something Goes Wrong</h2>
+    <p style="margin:0 0 16px 0;">
+      The most common issue is a device that has not been approved yet. If a page will not load, check that the device appears in your network list and that it shows as connected. A quick disconnect and reconnect on that device solves most of these cases.
+    </p>
+    <p style="margin:0 0 16px 0;">
+      If an app starts but does not respond, restart it from the dashboard. Restarting one app never affects the others. If the dashboard itself is unreachable, check that the machine is switched on and awake, and that it has not gone to sleep on a timer.
+    </p>
+    <p style="margin:0;">
+      For anything else, the download page includes a short support section and a place to report a problem. Include the name of the app and what you were doing when it stopped, and someone will be able to help.
+    </p>
+  </section>
+
+</div>
+
 </body>
 </html>
